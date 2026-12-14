@@ -1,0 +1,17 @@
+# CCS / Eclipse build output
+Debug/
+Release/
+*.obj
+*.out
+*.map
+*.d
+*.pp
+
+# Lokalna podesavanja CCS-a
+.launches/
+.metadata/
+RemoteSystemsTempFiles/
+
+# OS
+.DS_Store
+Thumbs.db

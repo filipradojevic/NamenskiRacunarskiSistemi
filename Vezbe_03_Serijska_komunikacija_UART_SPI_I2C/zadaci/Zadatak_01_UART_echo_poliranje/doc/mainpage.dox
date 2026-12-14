@@ -1,0 +1,13 @@
+/**
+ * @mainpage
+ *
+ * @section intro Introduction
+ * Example of generated Documentation
+ *
+ * @subsection sub_det Details
+ * For more details, look at <a href="http://www.doxygen.org">Doxygen webpage</a>.
+ *
+ * @section task Task description
+ * Write C project for the development system which waits until data is received
+ * using UART, increments that data and sends it back to PC.
+ */

@@ -1,0 +1,13 @@
+/**
+ * @mainpage
+ *
+ * @section intro Introduction
+ * Example of generated Documentation
+ *
+ * @subsection sub_det Details
+ * For more details, look at <a href="http://www.doxygen.org">Doxygen webpage</a>.
+ *
+ * @section task Task description
+ * Write C project for the development system which waits until 4 bytes are 
+ * received using UART and sends them back to PC in reverse order.
+ */
